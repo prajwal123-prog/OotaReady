@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ff5000">
+    <title>OotaReady | Food Delivered With Love</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">OotaReady<span>.</span></a>
+
+        <a href="#restaurants" class="delivery-location">
+            <span class="pin">📍</span>
+            <span>
+                <small>Deliver to</small>
+                <strong>Your Location ▾</strong>
+            </span>
+        </a>
+
+        <form class="search-bar" id="searchForm">
+            <span>⌕</span>
+            <input type="search" id="searchInput"
+                   placeholder="Search food or restaurants..."
+                   aria-label="Search food or restaurants">
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="nav-actions">
+            <a href="#restaurants">Restaurants</a>
+            <a href="#popular">Dishes</a>
+            <a href="#cart" class="cart-nav">
+                🛒 Cart <span id="navCartCount">0</span>
+            </a>
+            <a href="signin.html" class="signin-link">Sign In</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">GOOD FOOD, GOOD MOOD</span>
+
+                <h1>
+                    Your cravings.<br>
+                    Our <span>delivery.</span>
+                </h1>
+
+                <p>
+                    From flavour-packed biryani to cheesy pizza,
+                    discover delicious food from your favourite
+                    restaurants, delivered to your doorstep.
+                </p>
+
+                <a href="#restaurants" class="primary-link">
+                    Explore food <span>→</span>
+                </a>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>Fresh</strong>
+                        <small>Every order</small>
+                    </div>
+                    <div>
+                        <strong>Delicious</strong>
+                        <small>Every bite</small>
+                    </div>
+                    <div>
+                        <strong>Foodie</strong>
+                        <small>Every day</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                    alt="Delicious freshly made burger"
+                    onerror="this.onerror=null;this.src='https://placehold.co/700x500/fff0e5/ff5000?text=Delicious+Food'">
+
+                <div class="hero-badge">
+                    <span>🍽️</span>
+                    <div>
+                        <strong>Made for food lovers</strong>
+                        <small>Your next favourite meal awaits</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE</span>
+                    <h2>What are you craving?</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="#popular" data-category="burger">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=300&amp;q=80"
+                         alt="Burger"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Burger'">
+                    <h3>Burgers</h3>
+                </a>
+
+                <a class="category-card" href="#popular" data-category="pizza">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=300&amp;q=80"
+                         alt="Pizza"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Pizza'">
+                    <h3>Pizza</h3>
+                </a>
+
+                <a class="category-card" href="#popular" data-category="biryani">
+                    <img src="https://i.pinimg.com/736x/22/7c/7a/227c7a722bf31271b6fb0966e46712d0.jpg"
+                         alt="Biryani"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Biryani'">
+                    <h3>Biryani</h3>
+                </a>
+
+                <a class="category-card" href="#popular" data-category="indian">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&amp;fit=crop&amp;w=300&amp;q=80"
+                         alt="Indian curry"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Indian+Food'">
+                    <h3>Indian</h3>
+                </a>
+
+                <a class="category-card" href="#popular" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&amp;fit=crop&amp;w=300&amp;q=80"
+                         alt="Dessert"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Desserts'">
+                    <h3>Desserts</h3>
+                </a>
+
+                <a class="category-card" href="#popular" data-category="drinks">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=300&amp;q=80"
+                         alt="Milkshake"
+                         onerror="this.onerror=null;this.src='https://placehold.co/300x200/fff0e5/ff5000?text=Drinks'">
+                    <h3>Drinks</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- OFFER -->
+        <section class="offer-banner">
+            <div class="offer-content">
+                <span class="eyebrow">A LITTLE SOMETHING SPECIAL</span>
+                <h2>Big flavours.<br>Happy prices.</h2>
+                <p>Explore your next favourite meal on Foodie.</p>
+                <a href="#popular" class="primary-link">Explore dishes →</a>
+            </div>
+            <div class="offer-art" aria-hidden="true">🍕</div>
+        </section>
+
+        <!-- RESTAURANTS -->
+        <section class="section" id="restaurants">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">DISCOVER PLACES</span>
+                    <h2>Popular restaurants</h2>
+                    <p class="section-description">
+                        Something delicious is waiting for you.
+                    </p>
+                </div>
+            </div>
+
+            <div class="restaurant-grid">
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                             alt="Burger House food"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff0e5/ff5000?text=Burgers'">
+                        <span class="image-label">BESTSELLER</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-title">
+                            <h3>Burger House</h3>
+                            <span class="rating">★ 4.5</span>
+                        </div>
+                        <p>Burgers · Fast Food</p>
+                        <div class="restaurant-meta">
+                            <span>₹200 for two</span>
+                            <span>20–30 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://i.pinimg.com/736x/22/7c/7a/227c7a722bf31271b6fb0966e46712d0.jpg"
+                             alt="Spice Route biryani"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff0e5/ff5000?text=Biryani'">
+                        <span class="image-label">POPULAR</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-title">
+                            <h3>Spice Route</h3>
+                            <span class="rating">★ 4.7</span>
+                        </div>
+                        <p>Biryani · North Indian</p>
+                        <div class="restaurant-meta">
+                            <span>₹350 for two</span>
+                            <span>25–35 min</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                             alt="Pizza Corner pizza"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/fff0e5/ff5000?text=Pizza'">
+                        <span class="image-label">FAN FAVOURITE</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-title">
+                            <h3>Pizza Corner</h3>
+                            <span class="rating">★ 4.3</span>
+                        </div>
+                        <p>Pizza · Italian</p>
+                        <div class="restaurant-meta">
+                            <span>₹400 for two</span>
+                            <span>25–35 min</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- MENU AND ADD TO CART -->
+        <section class="section" id="popular">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">MADE TO MAKE YOU HUNGRY</span>
+                    <h2>Popular dishes</h2>
+                    <p class="section-description">
+                        Pick your favourites and add them to your cart.
+                    </p>
+                </div>
+            </div>
+
+            <div class="food-grid" id="foodGrid">
+
+                <article class="food-card"
+                         data-id="burger"
+                         data-name="Classic Burger"
+                         data-price="149"
+                         data-category="burger">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                             alt="Classic Burger"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Classic+Burger'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">FAST FOOD</span>
+                        <h3>Classic Burger</h3>
+                        <p>Juicy patty, fresh lettuce and cheese.</p>
+                        <div class="food-bottom">
+                            <strong>₹149</strong>
+                            <button type="button" class="add-button"
+                                    data-add="burger">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card"
+                         data-id="pizza"
+                         data-name="Cheese Pizza"
+                         data-price="229"
+                         data-category="pizza">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                             alt="Cheese Pizza"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Cheese+Pizza'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">ITALIAN</span>
+                        <h3>Cheese Pizza</h3>
+                        <p>Golden crust topped with melted cheese.</p>
+                        <div class="food-bottom">
+                            <strong>₹229</strong>
+                            <button type="button" class="add-button"
+                                    data-add="pizza">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card"
+                         data-id="chicken-biryani"
+                         data-name="Chicken Biryani"
+                         data-price="199"
+                         data-category="biryani">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;w=600&amp;q=85"
+                             alt="Chicken biryani with aromatic rice"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Chicken+Biryani'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">INDIAN FAVOURITE</span>
+                        <h3>Chicken Biryani</h3>
+                        <p>Aromatic rice with rich Indian spices.</p>
+                        <div class="food-bottom">
+                            <strong>₹199</strong>
+                            <button type="button" class="add-button"
+                                    data-add="chicken-biryani">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card"
+                         data-id="veg-biryani"
+                         data-name="Veg Dum Biryani"
+                         data-price="159"
+                         data-category="biryani">
+                    <div class="food-image">
+                        <img src="https://i.pinimg.com/1200x/76/25/9e/76259e3a4e25fcb4d48c465c715e7820.jpg"
+                             alt="Vegetable dum biryani"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Veg+Dum+Biryani'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">VEGETARIAN</span>
+                        <h3>Veg Dum Biryani</h3>
+                        <p>Fragrant basmati rice and vegetables.</p>
+                        <div class="food-bottom">
+                            <strong>₹159</strong>
+                            <button type="button" class="add-button"
+                                    data-add="veg-biryani">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card"
+                         data-id="indian-curry"
+                         data-name="Paneer Curry"
+                         data-price="179"
+                         data-category="indian">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                             alt="Indian curry"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Paneer+Curry'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">INDIAN</span>
+                        <h3>Paneer Curry</h3>
+                        <p>Rich, creamy curry with aromatic spices.</p>
+                        <div class="food-bottom">
+                            <strong>₹179</strong>
+                            <button type="button" class="add-button"
+                                    data-add="indian-curry">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card"
+                         data-id="dessert"
+                         data-name="Sweet Dessert"
+                         data-price="99"
+                         data-category="dessert">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                             alt="Sweet dessert"
+                             loading="lazy"
+                             onerror="this.onerror=null;this.src='https://placehold.co/500x300/fff0e5/ff5000?text=Dessert'">
+                    </div>
+                    <div class="food-details">
+                        <span class="food-category">SWEET TREATS</span>
+                        <h3>Sweet Dessert</h3>
+                        <p>A sweet finish to your favourite meal.</p>
+                        <div class="food-bottom">
+                            <strong>₹99</strong>
+                            <button type="button" class="add-button"
+                                    data-add="dessert">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults" hidden>
+                No matching dishes found. Try another search.
+            </p>
+        </section>
+
+        <!-- FUNCTIONAL CART -->
+        <section class="section cart-section" id="cart">
+            <div class="cart-panel">
+                <div class="cart-header">
+                    <div>
+                        <span class="eyebrow">YOUR ORDER</span>
+                        <h2>Your cart 🛒</h2>
+                    </div>
+                    <span class="cart-count" id="cartCount">0 items</span>
+                </div>
+
+                <div id="cartItems" class="cart-items">
+                    <div class="empty-cart">
+                        <span>🛍️</span>
+                        <h3>Your cart is looking hungry!</h3>
+                        <p>Add your favourite dishes to get started.</p>
+                        <a href="#popular" class="primary-link">Explore dishes →</a>
+                    </div>
+                </div>
+
+                <div id="cartSummary" hidden>
+                    <div class="total-row">
+                        <span>Item total</span>
+                        <strong id="itemTotal">₹0</strong>
+                    </div>
+                    <div class="total-row">
+                        <span>Delivery fee</span>
+                        <strong id="deliveryFee">₹0</strong>
+                    </div>
+                    <div class="total-row">
+                        <span>Taxes (5%)</span>
+                        <strong id="taxTotal">₹0</strong>
+                    </div>
+                    <div class="grand-total">
+                        <span>Grand total</span>
+                        <strong id="grandTotal">₹0</strong>
+                    </div>
+                    <button type="button" id="checkoutButton"
+                            class="checkout-button">
+                        Proceed to Checkout →
+                    </button>
+                    <p class="cart-note">
+                        Checkout is a frontend demo. No payment will be taken.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="home.html" class="logo">OotaReady<span>.</span></a>
+        <p>Good food. Great mood. Delivered with love.</p>
+        <div class="footer-links">
+            <a href="#restaurants">Restaurants</a>
+            <a href="#popular">Menu</a>
+            <a href="login.html">My Account</a>
+        </div>
+        <p class="copyright">© 2026 OotaReady. All rights reserved.</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ff5000;
+}
+
+.logo span {
+    color: #333;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+/* MAIN CONTAINER */
+
+.checkout-container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.checkout-container h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 28px;
+}
+
+/* LAYOUT */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.checkout-left,
+.checkout-right {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* CARDS */
+
+.checkout-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.checkout-card h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* ADDRESS */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.change-link {
+    color: #ff5000;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.change-link:hover {
+    text-decoration: underline;
+}
+
+.selected-address {
+    display: flex;
+    gap: 17px;
+    background: #fff8f4;
+    border: 1px solid #ffd5c2;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.address-icon {
+    font-size: 30px;
+    color: #ff5000;
+}
+
+.address-details {
+    line-height: 1.7;
+}
+
+.address-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+
+.address-title h3 {
+    font-size: 17px;
+}
+
+.address-tag {
+    background: #ff5000;
+    color: white;
+    font-size: 10px;
+    padding: 3px 9px;
+    border-radius: 4px;
+}
+
+.address-details p {
+    color: #666;
+    font-size: 14px;
+}
+
+.address-details .phone {
+    color: #333;
+    margin-top: 5px;
+}
+
+/* PAYMENT */
+
+.payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.payment-option:hover {
+    border-color: #ff5000;
+    background: #fff8f4;
+}
+
+.payment-option input {
+    accent-color: #ff5000;
+    width: 17px;
+    height: 17px;
+}
+
+.payment-icon {
+    font-size: 25px;
+}
+
+.payment-option h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.payment-option p {
+    font-size: 13px;
+    color: #888;
+}
+
+/* ORDER SUMMARY */
+
+.restaurant-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 17px;
+}
+
+.restaurant-name span {
+    font-size: 24px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.order-item h4 {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.order-item p {
+    color: #888;
+    font-size: 12px;
+}
+
+.price-details {
+    border-top: 1px solid #eee;
+    padding-top: 17px;
+}
+
+.price-details div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    color: #777;
+    font-size: 14px;
+}
+
+.grand-total {
+    border-top: 1px dashed #ccc;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+/* BUTTON */
+
+.place-order-btn {
+    width: 100%;
+    background: #ff5000;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.place-order-btn:hover {
+    background: #e74700;
+}
+
+.secure-text {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .navbar nav {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .checkout-card {
+        padding: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+.order-items {
+    width: 100%;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.item-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.item-details h4 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.item-details p {
+    font-size: 14px;
+    color: #777;
+    margin: 0;
+}
+
+.order-item strong {
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.order-subtitle {
+    padding-bottom: 15px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-subtitle p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.back-to-cart {
+    margin-bottom: 20px;
+}
+
+.back-to-cart a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #ff5000;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.back-to-cart a:hover {
+    color: #e74700;
+}
+
+.back-to-cart a span {
+    font-size: 20px;
+}
+
+.free-delivery {
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.free-delivery del {
+    color: #999;
+    font-size: 12px;
+    margin-right: 5px;
+    font-weight: normal;
+}
+
+.free-delivery-message {
+    font-size: 12px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.free-delivery-message {
+    color: #e66b20;
+}
+
+.free-delivery-unlocked {
+    font-size: 12px;
+    color: #16a34a;
+    margin-top: 8px;
+    font-weight: bold;
+}

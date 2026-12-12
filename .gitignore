@@ -1,0 +1,30 @@
+
+# Java compiled files
+*.class
+*.log
+
+# Build folders
+target/
+build/
+bin/
+
+# Eclipse workspace files
+.metadata/
+Servers/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Environment and secret configuration
+.env
+.env.*
+!.env.example
+config.properties
+application-local.properties
+
+# IDE folders
+.idea/
+.vscode/

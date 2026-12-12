@@ -1,0 +1,349 @@
+
+/* =========================================
+   CUSTOMER MANAGEMENT - OOTAREADY
+   Premium Admin Interface
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f7f8fa;
+}
+
+/* PAGE INTRODUCTION */
+
+.customer-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 34px;
+    margin: 28px 0;
+    background: linear-gradient(120deg, #fff 0%, #fff7f2 100%);
+    border: 1px solid #f0e7e1;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(35, 35, 35, 0.035);
+}
+
+.customer-welcome h2 {
+    color: #252525;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 8px 0;
+    letter-spacing: -0.5px;
+}
+
+.customer-welcome p:not(.welcome-label) {
+    color: #858585;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* CUSTOMER COUNT */
+
+.customer-count {
+    min-width: 155px;
+    padding: 17px 23px;
+    background: #fff;
+    border: 1px solid #f0e2d9;
+    border-radius: 11px;
+    text-align: center;
+}
+
+.customer-count span {
+    display: block;
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.customer-count strong {
+    display: block;
+    color: #ff5000;
+    font-size: 29px;
+    font-weight: 750;
+}
+
+/* CUSTOMER SECTION */
+
+.customer-section {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 13px;
+    padding: 26px;
+    box-shadow: 0 5px 20px rgba(35, 35, 35, 0.035);
+}
+
+.customer-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.customer-section-heading h2 {
+    color: #252525;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.customer-section-heading p {
+    color: #929292;
+    font-size: 13px;
+}
+
+/* TABLE WRAPPER */
+
+.customer-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #eeeeee;
+    border-radius: 9px;
+}
+
+/* CUSTOMER TABLE */
+
+.customer-table {
+    width: 100%;
+    min-width: 780px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+    text-align: left;
+}
+
+/* COLUMN WIDTHS */
+
+.customer-table th:nth-child(1),
+.customer-table td:nth-child(1) {
+    width: 8%;
+}
+
+.customer-table th:nth-child(2),
+.customer-table td:nth-child(2) {
+    width: 19%;
+}
+
+.customer-table th:nth-child(3),
+.customer-table td:nth-child(3) {
+    width: 25%;
+}
+
+.customer-table th:nth-child(4),
+.customer-table td:nth-child(4) {
+    width: 16%;
+}
+
+.customer-table th:nth-child(5),
+.customer-table td:nth-child(5) {
+    width: 32%;
+}
+
+/* TABLE HEADER */
+
+.customer-table thead {
+    background: #f8f9fb;
+}
+
+.customer-table th {
+    padding: 16px 13px;
+    color: #777;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.55px;
+    border-bottom: 1px solid #eaeaea;
+    white-space: nowrap;
+}
+
+/* TABLE BODY */
+
+.customer-table td {
+    padding: 17px 13px;
+    color: #555;
+    font-size: 12px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.customer-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.customer-table tbody tr:hover {
+    background: #fffaf7;
+}
+
+.customer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* CUSTOMER ID */
+
+.customer-id {
+    color: #999 !important;
+    font-size: 11px !important;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* CUSTOMER NAME */
+
+.customer-name strong {
+    color: #292929;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* CUSTOMER EMAIL */
+
+.customer-email {
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+/* CUSTOMER PHONE */
+
+.customer-phone {
+    white-space: nowrap;
+    color: #666;
+}
+
+/* CUSTOMER ADDRESS */
+
+.customer-address {
+    color: #888;
+    font-size: 11px !important;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* EMPTY STATE */
+
+.customer-empty {
+    padding: 45px 15px !important;
+    color: #999 !important;
+    text-align: center;
+    font-size: 14px !important;
+}
+
+/* FOOTER */
+
+.admin-footer {
+    margin-top: 30px;
+    padding: 20px 5px;
+    color: #999;
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid #ededed;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .customer-section {
+        padding: 20px;
+    }
+
+    .customer-table th,
+    .customer-table td {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .customer-welcome {
+        padding: 25px;
+    }
+
+    .customer-table {
+        min-width: 780px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .customer-welcome {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .customer-count {
+        width: 100%;
+    }
+
+    .customer-section {
+        padding: 16px;
+    }
+
+    .customer-table {
+        min-width: 780px;
+    }
+}
+
+
+/* =========================================
+   CUSTOMER SEARCH
+========================================= */
+
+.customer-search {
+    width: 320px;
+    max-width: 100%;
+    position: relative;
+}
+
+.customer-search input {
+    width: 100%;
+    height: 42px;
+    padding: 0 15px 0 40px;
+    background: #fafafa;
+    border: 1px solid #e9e9e9;
+    border-radius: 8px;
+    outline: none;
+    color: #333;
+    font-family: inherit;
+    font-size: 12px;
+    transition: all 0.25s ease;
+}
+
+.customer-search input::placeholder {
+    color: #a3a3a3;
+}
+
+.customer-search input:focus {
+    background: #fff;
+    border-color: #ff5000;
+    box-shadow: 0 0 0 3px rgba(255, 80, 0, 0.08);
+}
+
+.customer-search::before {
+    content: "⌕";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-53%);
+    color: #999;
+    font-size: 21px;
+    pointer-events: none;
+}
+
+@media (max-width: 600px) {
+    .customer-search {
+        width: 100%;
+    }
+
+    .customer-section-heading {
+        align-items: stretch;
+    }
+}
+

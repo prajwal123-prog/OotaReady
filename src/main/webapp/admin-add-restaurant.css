@@ -1,0 +1,182 @@
+
+/* ========================================
+   OOTAREADY - ADD RESTAURANT FORM
+======================================== */
+
+.add-restaurant-section {
+    background: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.form-heading {
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.form-heading h2 {
+    color: #292929;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.form-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+
+/* FORM LAYOUT */
+
+.restaurant-form {
+    width: 100%;
+    max-width: 850px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 23px;
+    flex: 1;
+}
+
+.form-row {
+    display: flex;
+    gap: 22px;
+}
+
+.form-group label {
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+
+/* INPUTS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 7px;
+    background: #fff;
+    color: #292929;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input,
+.form-group select {
+    min-height: 44px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ff5000;
+    box-shadow: 0 0 0 3px rgba(255, 80, 0, 0.09);
+}
+
+
+/* FORM ACTIONS */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 13px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.cancel-btn,
+.save-restaurant-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 125px;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cancel-btn {
+    color: #555;
+    background: #f2f2f2;
+    border: 1px solid #e5e5e5;
+}
+
+.cancel-btn:hover {
+    background: #e7e7e7;
+}
+
+.save-restaurant-btn {
+    color: #fff;
+    background: #ff5000;
+    border: 1px solid #ff5000;
+}
+
+.save-restaurant-btn:hover {
+    background: #e64700;
+    border-color: #e64700;
+    transform: translateY(-2px);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .add-restaurant-section {
+        padding: 22px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .cancel-btn,
+    .save-restaurant-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .add-restaurant-section {
+        padding: 17px;
+    }
+
+    .form-heading h2 {
+        font-size: 18px;
+    }
+}

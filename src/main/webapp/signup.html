@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up | OotaReady</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="signup-container">
+
+        <!-- LEFT ORANGE SECTION -->
+
+        <div class="left-section">
+
+            <a href="index.html" class="logo">
+                OotaReady<span>.</span>
+            </a>
+
+            <div class="left-content">
+
+                <span class="tagline">GOOD FOOD, GOOD MOOD</span>
+
+                <h1>
+                    Your cravings.<br>
+                    Our delivery.
+                </h1>
+
+                <p>
+                    Join OotaReady and discover delicious food
+                    from your favourite restaurants.
+                    Fresh meals, delivered right to your doorstep.
+                </p>
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000"
+                         alt="Delicious burger">
+                </div>
+
+                <div class="food-features">
+                    <div>
+                        <h3>Fresh</h3>
+                        <span>Every order</span>
+                    </div>
+
+                    <div>
+                        <h3>Delicious</h3>
+                        <span>Every bite</span>
+                    </div>
+
+                    <div>
+                        <h3>Foodie</h3>
+                        <span>Every day</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT WHITE SECTION -->
+
+        <div class="right-section">
+
+            <div class="form-container">
+
+                <div class="form-heading">
+
+                    <span class="form-tagline">
+                        WELCOME TO OOTAREADY
+                    </span>
+
+                    <h2>Create Account</h2>
+
+                    <p>
+                        Sign up to get started with your favourite food.
+                    </p>
+
+                </div>
+
+
+                <form action="callSignUp" method="post">
+
+                    <!-- FULL NAME -->
+
+                    <div class="input-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your full name"
+                               required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email address"
+                               required>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="input-group">
+
+                        <label for="password">Password</label>
+
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               placeholder="Create a password"
+                               minlength="6"
+                               required>
+
+                    </div>
+
+
+                    <!-- PHONE NUMBER -->
+
+                    <div class="input-group">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="Enter 10-digit phone number"
+                               pattern="[0-9]{10}"
+                               maxlength="10"
+                               required>
+
+                    </div>
+
+
+                    <!-- ADDRESS -->
+
+                    <div class="input-group">
+
+                        <label for="address">Delivery Address</label>
+
+                        <textarea id="address"
+                                  name="address"
+                                  rows="3"
+                                  placeholder="Enter your complete address"
+                                  required></textarea>
+
+                    </div>
+
+
+                    <!-- ROLE -->
+
+                    <div class="input-group">
+
+                        <label for="role">Select Role</label>
+
+                        <select id="role"
+                                name="role"
+                                required>
+
+                            <option value="" disabled selected>
+                                Select your role
+                            </option>
+
+                            <option value="CUSTOMER">
+                                Customer
+                            </option>
+
+                            <option value="RESTAURANT_OWNER">
+                                Restaurant Owner
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- SIGNUP BUTTON -->
+
+                    <button type="submit" class="signup-btn">
+                        Create Account
+                        <span>→</span>
+                    </button>
+
+
+                    <!-- SIGNIN LINK -->
+
+                    <div class="signin-link">
+
+                        Already have an account?
+
+                        <a href="signin.html">Sign In</a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
