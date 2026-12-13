@@ -11,7 +11,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Order Successful - OotaReady</title>
 <link rel="stylesheet"
-      href="<%= request.getContextPath() %>/ordersuccess.css?v=10">
+	href="<%= request.getContextPath() %>/ordersuccess.css?v=10">
 </head>
 
 <body>
@@ -30,7 +30,7 @@
 
 		<section class="success-card">
 
-			
+
 			<!-- SUCCESS ANIMATION -->
 			<div id="orderRiderFrame" class="success-icon">
 
@@ -76,17 +76,52 @@
 
 			</div>
 
+
 			<!-- DELIVERY INFORMATION -->
+			<%
+    com.foody.model.Address deliveryAddress =
+            (com.foody.model.Address) request.getAttribute("deliveryAddress");
+%>
+
 			<div class="delivery-info">
-
 				<div class="delivery-icon">📍</div>
-
 				<div>
 					<h3>Delivery Address</h3>
-					<p>Your selected delivery address will appear here.</p>
-				</div>
 
+					<% if (deliveryAddress != null) { %>
+
+					<p>
+						<strong><%= deliveryAddress.getFullName() %></strong><br>
+						<%= deliveryAddress.getMobile() %><br>
+						<%= deliveryAddress.getHouse() %>,
+						<%= deliveryAddress.getStreet() %><br>
+
+						<% if (deliveryAddress.getLandmark() != null &&
+                       !deliveryAddress.getLandmark().trim().isEmpty()) { %>
+						Near
+						<%= deliveryAddress.getLandmark() %><br>
+						<% } %>
+
+						<%= deliveryAddress.getCity() %>,
+						<%= deliveryAddress.getState() %>
+						-
+						<%= deliveryAddress.getPincode() %><br> <strong><%= deliveryAddress.getAddressType() %></strong>
+					</p>
+
+					<% if (deliveryAddress.getInstructions() != null &&
+                   !deliveryAddress.getInstructions().trim().isEmpty()) { %>
+					<p>
+						Delivery Instructions:
+						<%= deliveryAddress.getInstructions() %>
+					</p>
+					<% } %>
+
+					<% } else { %>
+					<p>Delivery address is unavailable.</p>
+					<% } %>
+				</div>
 			</div>
+
 
 			<!-- ACTION BUTTONS -->
 			<div class="success-actions">

@@ -232,14 +232,17 @@ public class PaymentServlet extends HttpServlet {
 
             session.removeAttribute("restaurentId");
 
-            // Send order details to success page
+         // Send order details to success page
             req.setAttribute("orderId", orderId);
 
             req.setAttribute("grandTotal", grandTotal);
 
+            req.setAttribute("deliveryAddress", deliveryAddress);
+
+            req.setAttribute("paymentMethod", paymentMethod);
+
             req.getRequestDispatcher("/ordersuccess.jsp")
                     .forward(req, resp);
-
             return;
 
         } else {
