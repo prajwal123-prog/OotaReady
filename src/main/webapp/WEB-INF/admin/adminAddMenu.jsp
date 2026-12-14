@@ -113,6 +113,7 @@
                             <option value="Dinner">Dinner</option>
                             <option value="Snacks">Snacks</option>
                             <option value="Desserts">Desserts</option>
+                            <option value="Desserts">Starters</option>
                             <option value="Beverages">Beverages</option>
                         </select>
                     </div>
