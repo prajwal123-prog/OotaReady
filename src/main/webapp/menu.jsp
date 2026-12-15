@@ -57,7 +57,7 @@
 
     <nav class="navbar">
 
-        <a href="home.html" class="logo">
+        <a href="<%= request.getContextPath() %>/callHome" class="logo">
             OotaReady<span>.</span>
         </a>
 
